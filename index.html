@@ -309,6 +309,7 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
       <a href="#pricing">Pricing</a>
       <a href="#reviews">Reviews</a>
       <a href="#faq">FAQ</a>
+      <a href="stormbreaker/" style="color:#E0AB45;font-weight:600">⚡ Stormbreaker</a>
     </div>
     <div class="nav-cta">
       <a class="free" href="https://t.me/sirhanschannelwelcoming_bot" target="_blank" rel="noopener">Free Telegram</a>
@@ -322,7 +323,8 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
     <div class="hero-copy">
       <span class="pill live"><span class="dot"></span>Live trading community · Tue &amp; Thu</span>
       <h1>Structure.<br>Sessions.<br><span class="g">Self-control.</span></h1>
-      <p class="lede"><strong>11 years of trading experience. Mindset coach.</strong> I trade <strong>Gold, US30 and NAS</strong> and teach the three things that changed my trading: reading 4-hour structure, timing entries around the London, New York and Asia sessions, and managing the mind behind every trade.</p>
+      <p class="lede">I'm <strong>Hans Felix</strong>, known to most of my students as <strong>SirHans</strong>. <strong>11 years of trading experience. Mindset coach.</strong> I trade <strong>Gold, US30 and NAS</strong> every week, and I've spent years teaching traders what took me the longest to learn: reading 4-hour structure, timing entries around the London, New York and Asia sessions, and managing the mind behind every trade.</p>
+      <p class="lede" style="font-size:1rem">Through Markets Apprentice Academy, my free Telegram channel and the Sunday webinar, I break down live charts the way I actually trade them.</p>
       <div class="cta-row">
         <a class="btn btn-gold" href="https://whop.com/community-live-trading-access/community-live-trading-access/" target="_blank" rel="noopener">Trade with me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn" href="https://t.me/sirhanschannelwelcoming_bot?start=signal" target="_blank" rel="noopener">Copy my trades</a>
@@ -481,19 +483,40 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
   </div>
 </section>
 
-<section id="method">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="pill">The method</span>
-      <h2>Clear plan. <span class="g">Zero guesswork.</span></h2>
-      <p class="muted">Strategy is only part of it. My bootcamps usually don't touch entries until day two or three, because discipline, patience and risk come first.</p>
+<style>
+.sbv { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(28px, 5vw, 56px); align-items: center; }
+.sbv .frame { position: relative; border-radius: 22px; overflow: hidden; aspect-ratio: 16 / 9; background: #05070A; border: 1px solid rgba(90,255,150,.4); box-shadow: 0 40px 90px -30px rgba(40,255,130,.35); }
+.sbv video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sbv .play { position: absolute; inset: 0; margin: auto; width: 84px; height: 84px; border-radius: 50%; border: 0; cursor: pointer; background: linear-gradient(180deg, #F0C062, #D59B33); display: grid; place-items: center; box-shadow: 0 0 0 10px rgba(224,171,69,.15), 0 10px 30px rgba(0,0,0,.5); transition: transform .2s, opacity .2s; }
+.sbv .play:hover { transform: scale(1.06); }
+.sbv .play svg { width: 30px; height: 30px; margin-left: 5px; fill: var(--gold-ink); }
+.sbv .frame.playing .play { opacity: 0; pointer-events: none; }
+.sbv .copy { display: grid; gap: 18px; justify-items: start; }
+.sbv .terms { display: flex; flex-wrap: wrap; gap: 10px; }
+.sbv .term { display: grid; gap: 2px; padding: 12px 16px; border-radius: 14px; background: rgba(236,231,220,.03); border: 1px solid var(--line2); }
+.sbv .term b { font-family: var(--display); font-size: 1.6rem; line-height: 1; }
+.sbv .term span { font-family: var(--mono); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+.sbv .risk { font-size: .82rem; color: var(--dim); }
+@media (max-width: 900px) { .sbv { grid-template-columns: 1fr; } }
+</style>
+<section id="stormbreaker">
+  <span class="glow-l"></span>
+  <div class="wrap sbv">
+    <div class="frame rv" id="sbframe">
+      <video id="sbvid" src="stormbreaker/stormbreaker.mp4" poster="stormbreaker/poster.jpg" preload="metadata" playsinline></video>
+      <button class="play" id="sbplay" aria-label="Play the Stormbreaker video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></button>
     </div>
-    <div class="about-strip rv">
-      <h3>Trader first. <span class="g">Teacher by choice.</span></h3>
-      <div class="txt">
-        <p>I'm Hans Felix, known to most of my students as SirHans. I trade the markets every week, and I've spent years teaching traders what took me the longest to learn.</p>
-        <p>Through Markets Apprentice Academy, my free Telegram channel and the Sunday webinar, I break down live charts the way I actually trade them.</p>
+    <div class="copy rv">
+      <span class="pill">⚡ New · Stormbreaker</span>
+      <h2>Plug in. <span class="g">Let the algo do the work.</span></h2>
+      <p class="muted">My auto-trading system, backtested across 20 years. It trades multiple markets hands-free, for people with a 9-to-5, traders still learning, and experienced traders looking for passive income.</p>
+      <div class="terms">
+        <div class="term"><b>$500</b><span>Minimum</span></div>
+        <div class="term"><b>20%</b><span>Performance fee</span></div>
+        <div class="term"><b>$0</b><span>Monthly fee</span></div>
       </div>
+      <a class="btn btn-gold" href="stormbreaker/">See how Stormbreaker works</a>
+      <p class="risk">Trading still carries high risk. Only trade with capital you can afford to lose.</p>
     </div>
   </div>
 </section>
@@ -707,7 +730,7 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
   <div class="wrap">
     <div class="row">
       <a class="brand" href="#top"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#E0AB45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-6 4 3 7-9"/><path d="M15 5h4v4"/></svg></span>Sir<b>Hans</b></a>
-      <div class="links"><a href="#offers">Offers</a><a href="#proof">Proof</a><a href="#courses">Courses</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a></div>
+      <div class="links"><a href="#offers">Offers</a><a href="#proof">Proof</a><a href="#courses">Courses</a><a href="#pricing">Pricing</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="stormbreaker/">Stormbreaker</a></div>
     </div>
     <p class="muted" style="font-size:.9rem">Markets Apprentice Academy · © <span id="yr">2026</span></p>
     <p class="disclaimer">Trading forex, indices and commodities involves substantial risk and is not suitable for everyone. Everything on this page and in my programs is for education only and is not financial advice. Past performance and student experiences do not guarantee future results.</p>
@@ -758,6 +781,10 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
   var heroImg = document.querySelector(".photo-card img"), posterImg = document.getElementById("poster-img");
   if (heroImg && posterImg) posterImg.src = heroImg.src;
 
+  var sv = document.getElementById("sbvid"), sf = document.getElementById("sbframe"), sp = document.getElementById("sbplay");
+  if (sv) { sp.addEventListener("click", function () { sv.play().catch(function () {}); });
+    sv.addEventListener("play", function () { sf.classList.add("playing"); sv.controls = true; });
+    sv.addEventListener("pause", function () { sf.classList.remove("playing"); }); }
   // reveal on scroll
   var els = document.querySelectorAll(".rv");
   if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
