@@ -256,6 +256,19 @@ section { position: relative; overflow-x: clip; padding-block: clamp(72px, 10vw,
       <div class="step rv"><span class="n">02</span><h3>Open Stormbreaker</h3><p>Once you're registered, tap the direct link. It takes you straight to the Stormbreaker auto copier. Fund at least $500 and hit follow.</p><a class="btn btn-block" href="https://dashboard.genesisfxmarkets.com/copy-trading/0dc261be-02fc-47be-a3c0-d3ec49093365" target="_blank" rel="noopener">Step 2: Open Stormbreaker</a></div>
       <div class="step hot rv"><span class="n">03</span><h3>Trades copy automatically</h3><p>That's it. When the algo takes a trade, your account takes it too. Same entry, stop and exit, while you're at work, asleep or still learning.</p><a class="btn btn-block" href="https://t.me/TheRealSirHansFelix" target="_blank" rel="noopener">Stuck? Message me</a></div>
     </div>
+    <div class="setup-shot rv">
+      <img src="shots/copy-settings.jpg" alt="Genesis FX Markets copy settings screen: select account, lot size mode, subscription amount, terms, Start Copying" loading="lazy" width="896" height="535">
+      <div>
+        <h3>What step 2 looks like</h3>
+        <ol>
+          <li>Select your trading account</li>
+          <li>Keep <strong>Match the Strategy</strong> to copy its risk, or set your own risk %</li>
+          <li>Enter your amount ($500 minimum)</li>
+          <li>Agree to the terms and hit <strong>Start Copying</strong></li>
+        </ol>
+        <p class="note">Screenshot from Nov 25, 2026, before the strategy was renamed Stormbreaker.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -277,6 +290,22 @@ section { position: relative; overflow-x: clip; padding-block: clamp(72px, 10vw,
 .pf .bar { height: 14px; border-radius: 99px; background: rgba(236,231,220,.06); overflow: hidden; }
 .pf .bar i { display: block; height: 100%; border-radius: 99px; }
 @media (max-width: 760px) { .why { grid-template-columns: 1fr; } }
+.shots { display: grid; grid-template-columns: .9fr 1.3fr 1.3fr; gap: 18px; margin-top: 34px; align-items: start; }
+.shot { margin: 0; display: grid; gap: 10px; }
+.shot a { display: block; border-radius: 16px; overflow: hidden; border: 1px solid rgba(63,179,127,.35); background: #05070A; transition: transform .2s, border-color .2s; }
+.shot a:hover { transform: translateY(-3px); border-color: rgba(63,179,127,.7); }
+.shot img { width: 100%; height: auto; }
+.shot figcaption { font-size: .84rem; color: var(--muted); }
+.shots-head { margin-top: 44px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 20px; }
+.shots-head h3 { font-family: var(--body); text-transform: none; font-weight: 700; font-size: 1.2rem; }
+.shots-head span { font-size: .84rem; color: var(--dim); }
+@media (max-width: 960px) { .shots { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; } }
+.setup-shot { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(24px, 4vw, 48px); align-items: center; margin-top: 26px; padding: clamp(22px, 3vw, 32px); border-radius: 22px; border: 1px solid var(--line); background: var(--surface); }
+.setup-shot img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line2); }
+.setup-shot ol { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; color: #D2D6D6; }
+.setup-shot h3 { font-family: var(--body); text-transform: none; font-weight: 700; font-size: 1.25rem; margin-bottom: 12px; }
+.setup-shot .note { font-size: .8rem; color: var(--dim); margin-top: 12px; }
+@media (max-width: 860px) { .setup-shot { grid-template-columns: 1fr; } }
 .fine { font-size: .8rem; color: var(--dim); max-width: 82ch; margin: 16px auto 0; text-align: center; }
 </style>
 <section id="results">
@@ -305,6 +334,12 @@ section { position: relative; overflow-x: clip; padding-block: clamp(72px, 10vw,
         <h3>Early days, stated plainly</h3>
         <p>Fourteen days and 133 trades is a strong start, not a long track record. Results will swing, there will be losing days and weeks, and the next two weeks won't look exactly like the first two. Size in with money you can afford to see move.</p>
       </div>
+    </div>
+    <div class="shots-head rv"><h3>Inside the dashboard</h3><span>Early snapshots from Nov 25, 2026 (77 trades), when the strategy was listed as "Somic 20x". Click to enlarge.</span></div>
+    <div class="shots">
+      <figure class="shot rv"><a href="shots/daily-pnl.jpg" target="_blank" rel="noopener"><img src="shots/daily-pnl.jpg" alt="Net daily P&amp;L bars for Nov 17 to Nov 25, 2026, best trade $95.75, worst -$16.82" loading="lazy" width="507" height="449"></a><figcaption>Net daily P&amp;L, first 7 trading days</figcaption></figure>
+      <figure class="shot rv"><a href="shots/calendar.jpg" target="_blank" rel="noopener"><img src="shots/calendar.jpg" alt="November 2026 P&amp;L calendar: 7 trading days, all green, month P&amp;L +$936.20" loading="lazy" width="995" height="651"></a><figcaption>November calendar, 7 days traded as of Nov 25</figcaption></figure>
+      <figure class="shot rv"><a href="shots/overview.jpg" target="_blank" rel="noopener"><img src="shots/overview.jpg" alt="Cumulative P&amp;L chart Nov 17 to Nov 25 and strategy details" loading="lazy" width="1039" height="824"></a><figcaption>Cumulative P&amp;L and strategy details</figcaption></figure>
     </div>
     <p class="fine">Figures are live strategy results reported by Genesis FX Markets as of Dec 3, 2026, on a small account. They are not audited, are not a guarantee, and your results will differ with account size, fees and execution. Past performance does not guarantee future results.</p>
   </div>
