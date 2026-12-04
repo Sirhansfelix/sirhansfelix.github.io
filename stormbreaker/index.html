@@ -71,6 +71,8 @@ section { position: relative; overflow-x: clip; padding-block: clamp(72px, 10vw,
 .nav-links a:hover, .nav-links a.on { color: var(--fg); }
 .nav-links a.on { color: var(--gold); }
 .nav .btn { padding: 11px 20px; font-size: .95rem; }
+.nav-links a { white-space: nowrap; }
+@media (max-width: 1240px) { .nav-links a[href="#faq"], .nav-links a[href="#for"] { display: none; } }
 @media (max-width: 1000px) { .nav-links { display: none; } }
 @media (max-width: 420px) { .brand { font-size: 1.2rem; } .nav .btn { padding: 10px 14px; } }
 </style>
@@ -84,7 +86,7 @@ section { position: relative; overflow-x: clip; padding-block: clamp(72px, 10vw,
       <a href="#results">Results</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a class="on" href="#top">⚡ Stormbreaker</a>
+      <a class="on" href="#top">⚡ StormBreaker hands-free trading</a>
     </div>
     <a class="btn btn-gold" href="#how">Get Stormbreaker</a>
   </div>

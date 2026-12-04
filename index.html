@@ -75,6 +75,11 @@ section { position: relative; overflow-x: clip; padding-block: clamp(72px, 10vw,
 .nav-cta .free { text-decoration: none; font-weight: 600; font-size: .95rem; color: var(--fg); opacity: .9; }
 .nav-cta .free:hover { color: var(--gold); }
 .nav .btn { padding: 11px 20px; font-size: .95rem; }
+.nav-links { gap: clamp(16px, 1.8vw, 30px); }
+.nav-links a { white-space: nowrap; }
+.nav-cta .free { white-space: nowrap; }
+@media (max-width: 1280px) { .nav-links a[href="#courses"], .nav-links a[href="#reviews"] { display: none; } }
+@media (max-width: 1120px) { .nav-links a[href="#proof"], .nav-cta .free { display: none; } }
 @media (max-width: 1000px) { .nav-links { display: none; } }
 @media (max-width: 520px) { .nav-cta .free { display: none; } .brand { font-size: 1.25rem; } }
 
@@ -309,7 +314,7 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
       <a href="#pricing">Pricing</a>
       <a href="#reviews">Reviews</a>
       <a href="#faq">FAQ</a>
-      <a href="stormbreaker/" style="color:#E0AB45;font-weight:600">⚡ Stormbreaker</a>
+      <a href="stormbreaker/" style="color:#E0AB45;font-weight:600">⚡ StormBreaker hands-free trading</a>
     </div>
     <div class="nav-cta">
       <a class="free" href="https://t.me/sirhanschannelwelcoming_bot" target="_blank" rel="noopener">Free Telegram</a>
