@@ -320,7 +320,7 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
     </div>
     <div class="nav-cta">
       <a class="free" href="https://t.me/sirhanschannelwelcoming_bot" target="_blank" rel="noopener">Free Telegram</a>
-      <a class="btn btn-gold" href="https://whop.com/community-live-trading-access/community-live-trading-access/" target="_blank" rel="noopener">Trade with me</a>
+      <a class="btn btn-gold" href="https://whop.com/checkout/plan_ZBbjEfQihp5TJ?promoCode=HOLIDAY40" data-live-cta target="_blank" rel="noopener">Trade with me</a>
     </div>
   </div>
   <a class="sb-strip" href="stormbreaker/">⚡ StormBreaker hands-free trading →</a>
@@ -334,7 +334,7 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
       <p class="lede">I'm <strong>Hans Felix</strong>, known to most of my students as <strong>SirHans</strong>. <strong>11 years of trading experience. Mindset coach.</strong> I trade <strong>Gold, US30 and NAS</strong> every week, and I've spent years teaching traders what took me the longest to learn: reading 4-hour structure, timing entries around the London, New York and Asia sessions, and managing the mind behind every trade.</p>
       <p class="lede" style="font-size:1rem">Through Markets Apprentice Academy, my free Telegram channel and the Sunday webinar, I break down live charts the way I actually trade them.</p>
       <div class="cta-row">
-        <a class="btn btn-gold" href="https://whop.com/community-live-trading-access/community-live-trading-access/" target="_blank" rel="noopener">Trade with me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-gold" href="https://whop.com/checkout/plan_ZBbjEfQihp5TJ?promoCode=HOLIDAY40" data-live-cta target="_blank" rel="noopener">Trade with me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn" href="https://t.me/sirhanschannelwelcoming_bot?start=signal" target="_blank" rel="noopener">Copy my trades</a>
         <a class="btn" href="#courses" id="courses-btn">My courses</a>
       </div>
@@ -382,7 +382,7 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
           <li>Where I enter, where the stop goes, when I take profit</li>
           <li>Tue &amp; Thu · 9:00 AM ET and 7:00 PM ET (Asia session)</li>
         </ul>
-        <a class="btn btn-gold btn-block" href="https://whop.com/community-live-trading-access/community-live-trading-access/" target="_blank" rel="noopener">Get live access</a>
+        <a class="btn btn-gold btn-block" href="https://whop.com/checkout/plan_ZBbjEfQihp5TJ?promoCode=HOLIDAY40" data-live-cta target="_blank" rel="noopener">Get live access</a>
       </article>
       <article class="path rv">
         <div class="top"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg></span><span class="badge gold">Signals</span></div>
@@ -609,6 +609,7 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
         <div class="ribbon"><span class="badge gold">Most popular</span><span class="badge gold">Live</span></div>
         <h3>Live trading</h3>
         <div class="price"><b>$100</b><span>/ month</span></div>
+        <p class="sub holiday-note" style="color:var(--gold,#d4af37);font-weight:600">🎄 Holiday offer: $40/month for your first 6 months. New members, ends Dec 31.</p>
         <p class="sub">Everything in Free, plus:</p>
         <ul class="checks">
           <li>Live sessions every Tuesday &amp; Thursday</li>
@@ -618,7 +619,7 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
           <li>Gold, US30 and NAS100</li>
         </ul>
         <div>
-          <a class="btn btn-gold btn-block" href="https://whop.com/community-live-trading-access/community-live-trading-access/" target="_blank" rel="noopener">Get live access</a>
+          <a class="btn btn-gold btn-block" href="https://whop.com/checkout/plan_ZBbjEfQihp5TJ?promoCode=HOLIDAY40" data-live-cta target="_blank" rel="noopener">Get live access</a>
           <p class="foot">Powered by Whop</p>
         </div>
       </article>
@@ -812,6 +813,12 @@ footer .disclaimer { font-size: .8rem; color: var(--dim); max-width: 92ch; }
   f.width = "100%"; f.height = "100%"; f.style.border = "0";
   el.appendChild(f);
 })();
+</script>
+<script>
+/* Holiday offer: after Dec 31, 2026 (ET), send live buttons back to the regular Whop page and hide the note. */
+(function(){ if (Date.now() < Date.parse("2027-01-01T05:00:00Z")) return;
+  document.querySelectorAll("[data-live-cta]").forEach(function(a){ a.href = "https://whop.com/community-live-trading-access/community-live-trading-access/"; });
+  document.querySelectorAll(".holiday-note").forEach(function(e){ e.remove(); }); })();
 </script>
 </body>
 </html>
