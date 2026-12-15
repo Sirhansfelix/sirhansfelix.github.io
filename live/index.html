@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Live Trading Sessions with SirHansFelix</title>
+<meta name="description" content="Trade gold, US30 and NAS100 live with SirHansFelix every Tuesday and Thursday, 9 AM and 7 PM ET.">
+<meta property="og:title" content="Live Trading Sessions with SirHansFelix">
+<meta property="og:description" content="Trade alongside me in real time. Tue & Thu, 9 AM & 7 PM ET.">
+<meta property="og:url" content="https://sirhansfelix.github.io/live/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sirhansfelix.github.io/live/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07090B; --surface:#101418; --surface2:#151A1F;
+  --line:rgba(236,231,220,.09); --line2:rgba(236,231,220,.16);
+  --fg:#F1ECE2; --muted:#9AA3A6; --dim:#6C7579;
+  --gold:#E0AB45; --gold-ink:#0A0C0D; --glow:rgba(224,171,69,.35);
+  --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
+  --body:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.55;
+  background-image:radial-gradient(ellipse 80% 40% at 50% 0%,rgba(224,171,69,.10),transparent 70%);
+  padding-bottom:calc(86px + env(safe-area-inset-bottom))}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;max-width:1040px;margin:0 auto}
+.brand{font-family:var(--display);font-weight:800;letter-spacing:.06em;font-size:1.25rem;text-decoration:none}
+.brand b{color:var(--gold)}
+.hdr-link{font-size:.9rem;color:var(--muted);text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;
+  border-radius:12px;padding:16px 26px;font-size:1.05rem;transition:transform .15s ease,box-shadow .15s ease}
+.btn-gold{background:var(--gold);color:var(--gold-ink);box-shadow:0 10px 40px -10px var(--glow)}
+.btn-gold:hover{transform:translateY(-1px);box-shadow:0 14px 44px -8px var(--glow)}
+.btn-block{display:flex;width:100%}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;padding:8px 0 40px}
+@media(min-width:860px){.hero{grid-template-columns:1.05fr .95fr;gap:48px;padding:28px 0 64px}.hero-img{order:0}}
+.hero-img{order:2;border-radius:18px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 30px 80px -30px rgba(0,0,0,.8)}
+.hero-img img{display:block;width:100%;height:auto}
+.kicker{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:0 0 10px}
+h1{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(2.6rem,9vw,4.4rem);line-height:.95;margin:0 0 16px;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--gold)}
+.lede{color:var(--muted);font-size:1.08rem;max-width:520px;margin:0 0 22px}
+.offer{border:1px solid rgba(224,171,69,.45);background:linear-gradient(180deg,rgba(224,171,69,.12),rgba(224,171,69,.04));
+  border-radius:16px;padding:18px 18px 20px;margin:0 0 18px}
+.offer .tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--gold-ink);border-radius:999px;padding:4px 10px;margin-bottom:10px}
+.price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price .now{font-family:var(--display);font-weight:900;font-size:3rem;line-height:1}
+.price .per{color:var(--muted);font-weight:600}
+.price .was{color:var(--dim);text-decoration:line-through;font-weight:600}
+.offer p{margin:8px 0 0;color:var(--muted);font-size:.95rem}
+.countdown{font-weight:700;color:var(--fg)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px;color:var(--muted);font-size:.92rem}
+.meta span::before{content:"●";color:var(--gold);font-size:.6rem;margin-right:7px;vertical-align:2px}
+
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(2rem,6vw,2.8rem);line-height:1;margin:0 0 10px}
+h2 em{font-style:normal;color:var(--gold)}
+.sub{color:var(--muted);margin:0 0 26px;max-width:620px}
+
+/* clips */
+.clips{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+@media(min-width:700px){.clips{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-columns:auto;overflow:visible}}
+.clip{scroll-snap-align:start;background:var(--surface);border:1px solid var(--line2);border-radius:16px;overflow:hidden}
+.clip video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.clip figcaption{padding:12px 14px 14px;font-weight:600;font-size:.95rem}
+.clip figcaption small{display:block;color:var(--muted);font-weight:500;font-size:.82rem;margin-top:2px}
+.swipe{color:var(--dim);font-size:.85rem;margin-top:8px}
+@media(min-width:700px){.swipe{display:none}}
+
+/* get */
+.grid3{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card .n{font-family:var(--display);font-weight:900;color:var(--gold);font-size:1.6rem;line-height:1}
+.card h3{margin:10px 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.96rem}
+
+.sched{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px}
+.day{background:var(--surface);border:1px solid rgba(224,171,69,.35);border-radius:14px;padding:16px}
+.day b{display:block;font-family:var(--display);font-size:1.5rem;letter-spacing:.04em;color:var(--gold);text-transform:uppercase}
+.day div{margin-top:6px;font-weight:600}
+.day small{display:block;color:var(--muted);font-weight:500}
+
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--gold);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin:10px 0 0}
+
+.final{text-align:center}
+.final .btn{margin-top:8px}
+footer{border-top:1px solid var(--line);padding:28px 0 20px;color:var(--dim);font-size:.82rem}
+footer a{color:var(--muted)}
+
+/* sticky cta */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+  background:rgba(7,9,11,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line2)}
+.sticky .in{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sticky .txt{font-size:.82rem;color:var(--muted);line-height:1.25;flex:0 0 auto}
+.sticky .txt b{display:block;color:var(--fg);font-size:1rem}
+.sticky .btn{flex:1;padding:14px 16px}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="https://sirhansfelix.github.io/">SIRHANS<b>FELIX</b></a>
+  <a class="hdr-link" href="https://t.me/TheRealSirHansFelix" target="_blank" rel="noopener">Questions? Telegram</a>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="hero-img"><img src="flyer.jpg" alt="SirHansFelix Live Trading Sessions: Tuesday and Thursday, 9:00 AM and 7:00 PM EST" width="720" height="838"></div>
+    <div>
+      <p class="kicker">Live trading sessions</p>
+      <h1>Trade alongside me <em>in real time</em></h1>
+      <p class="lede">Watch me read structure, call entries, set the stop and manage the trade, live. Ask questions as it happens.</p>
+
+      <div class="offer" data-holiday>
+        <span class="tag">🎄 Holiday offer</span>
+        <div class="price"><span class="now">$40</span><span class="per">/ month for your first 6 months</span><span class="was">$100</span></div>
+        <p>New members only. Then $100/month. <span class="countdown" id="countdown">Ends Dec 31.</span></p>
+      </div>
+      <div class="offer" data-regular hidden>
+        <div class="price"><span class="now">$100</span><span class="per">/ month</span></div>
+        <p>16 live sessions a month.</p>
+      </div>
+
+      <a class="btn btn-gold btn-block" data-cta href="https://whop.com/checkout/plan_ZBbjEfQihp5TJ?promoCode=HOLIDAY40">Sign up for live sessions</a>
+      <div class="meta"><span>Tue &amp; Thu</span><span>9 AM &amp; 7 PM ET</span><span>Gold · US30 · NAS100</span></div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Straight from <em>the live calls</em></h2>
+    <p class="sub">No screenshots after the fact. These are real moments from my recent sessions: the setup, the entry and the reasoning, as it happened.</p>
+    <div class="clips">
+      <figure class="clip"><video src="clip1.mp4" poster="clip1.jpg" controls playsinline preload="none"></video>
+        <figcaption>Calling a gold sell live<small>Liquidity sweep, entry, stop above 3797</small></figcaption></figure>
+      <figure class="clip"><video src="clip3.mp4" poster="clip3.jpg" controls playsinline preload="none"></video>
+        <figcaption>The day after FOMC<small>Why I took this sell, step by step</small></figcaption></figure>
+      <figure class="clip"><video src="clip2.mp4" poster="clip2.jpg" controls playsinline preload="none"></video>
+        <figcaption>What a screenshot won't show you<small>Conviction, posture, knowing your stop</small></figcaption></figure>
+      <figure class="clip"><video src="clip4.mp4" poster="clip4.jpg" controls playsinline preload="none"></video>
+        <figcaption>How I approach FOMC day<small>Professionalism, not hype</small></figcaption></figure>
+    </div>
+    <p class="swipe">Swipe for more →</p>
+  </section>
+
+  <section>
+    <h2>What you <em>get</em></h2>
+    <p class="sub">4 live sessions a week, 16 a month.</p>
+    <div class="grid3">
+      <div class="card"><div class="n">01</div><h3>Every decision, explained</h3><p>Where I enter, where the stop goes, when I take profit, and why. You see the whole trade, not just the result.</p></div>
+      <div class="card"><div class="n">02</div><h3>Ask as it happens</h3><p>Bring your questions and your charts. We break down structure, sessions and fundamentals together.</p></div>
+      <div class="card"><div class="n">03</div><h3>Both sessions</h3><p>The New York session in the morning and the Asian session at night, so you can join around work.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The <em>schedule</em></h2>
+    <p class="sub">Eastern Time. Same Zoom room every session.</p>
+    <div class="sched">
+      <div class="day"><b>Tuesday</b><div>9:00 AM<small>NY session</small></div><div>7:00 PM<small>Asian session</small></div></div>
+      <div class="day"><b>Thursday</b><div>9:00 AM<small>NY session</small></div><div>7:00 PM<small>Asian session</small></div></div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Before you <em>join</em></h2>
+    <details><summary>Do I need experience?</summary><p>No. Beginners are welcome. You'll learn by watching how I plan and manage real trades, and you can ask anything.</p></details>
+    <details><summary>How do I get in after I sign up?</summary><p>You sign up through Whop. Your membership gives you access to the live sessions, and you join on Zoom at the scheduled times.</p></details>
+    <details><summary>How does the holiday price work?</summary><p>New members who sign up by December 31 pay $40/month for their first 6 months. After that it's the regular $100/month.</p></details>
+    <details><summary>Can I cancel?</summary><p>Yes, it's a monthly membership on Whop and you can cancel anytime.</p></details>
+    <details><summary>Still have questions?</summary><p>Message me on Telegram: <a href="https://t.me/TheRealSirHansFelix" target="_blank" rel="noopener">@TheRealSirHansFelix</a></p></details>
+  </section>
+
+  <section class="final">
+    <h2>See you <em>live</em></h2>
+    <p class="sub" style="margin-left:auto;margin-right:auto">Tuesday &amp; Thursday, 9 AM &amp; 7 PM ET.</p>
+    <a class="btn btn-gold" data-cta href="https://whop.com/checkout/plan_ZBbjEfQihp5TJ?promoCode=HOLIDAY40">Sign up for live sessions</a>
+  </section>
+
+  <footer>
+    <p>Trading carries high risk, including the loss of your entire investment. Live sessions are educational and are not financial advice. Past results don't guarantee future results. Only trade with money you can afford to lose.</p>
+    <p><a href="https://sirhansfelix.github.io/">sirhansfelix.github.io</a> · Markets Apprentice Academy · © 2026</p>
+  </footer>
+</main>
+
+<div class="sticky"><div class="in">
+  <div class="txt" data-holiday><b>$40/mo</b>first 6 months</div>
+  <div class="txt" data-regular hidden><b>$100/mo</b>live sessions</div>
+  <a class="btn btn-gold" data-cta href="https://whop.com/checkout/plan_ZBbjEfQihp5TJ?promoCode=HOLIDAY40">Sign up for live sessions</a>
+</div></div>
+
+<script>
+(function(){
+  // Holiday offer runs through Dec 31, 2026 11:59 PM ET, then the page switches to the regular $100 plan.
+  var END = Date.parse("2027-01-01T05:00:00Z");
+  var REGULAR = "https://whop.com/checkout/plan_ZBbjEfQihp5TJ";
+  function q(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  if (Date.now() >= END) {
+    q("[data-cta]").forEach(function(a){ a.href = REGULAR; });
+    q("[data-holiday]").forEach(function(e){ e.hidden = true; });
+    q("[data-regular]").forEach(function(e){ e.hidden = false; });
+  } else {
+    var days = Math.ceil((END - Date.now()) / 86400000);
+    var el = document.getElementById("countdown");
+    if (el) el.textContent = days <= 1 ? "Ends tonight." : "Ends Dec 31: " + days + " days left.";
+  }
+  // Only one clip plays at a time.
+  q("video").forEach(function(v){ v.addEventListener("play", function(){ q("video").forEach(function(o){ if (o !== v) o.pause(); }); }); });
+})();
+</script>
+</body>
+</html>
